@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Image coming soon">
+<rect width="800" height="800" fill="#141416"/>
+<g fill="none" stroke="#3f3f46" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="270" cy="470" r="110"/><circle cx="530" cy="470" r="110"/>
+<path d="M270,470 L370,470 L330,330 M370,470 L480,330 L530,470 M330,330 L480,330 M310,300 L360,300 M470,330 L460,290 L500,285"/>
+</g>
+<text x="400" y="660" text-anchor="middle" font-family="system-ui,sans-serif" font-size="30" fill="#52525b">Image coming soon</text>
+</svg>

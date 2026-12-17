@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#2a2a2e"/><stop offset="1" stop-color="#0c0c0e"/></radialGradient>
+<radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<ellipse cx="400" cy="610" rx="300" ry="34" fill="url(#sh)"/>
+<circle cx="560" cy="470" r="130" fill="none" stroke="#4a4a52" stroke-width="18"/>
+<circle cx="560" cy="470" r="118.0" fill="none" stroke="#d4d4d8" stroke-width="4"/>
+<line x1="560" y1="470" x2="672.0" y2="470.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="657.0" y2="526.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="616.0" y2="567.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="560.0" y2="582.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="504.0" y2="567.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="463.0" y2="526.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="448.0" y2="470.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="463.0" y2="414.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="504.0" y2="373.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="560.0" y2="358.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="616.0" y2="373.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="560" y1="470" x2="657.0" y2="414.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<circle cx="560" cy="470" r="9" fill="#e4e4e7"/>
+<circle cx="250" cy="530" r="70" fill="none" stroke="#4a4a52" stroke-width="16"/>
+<circle cx="250" cy="530" r="59.0" fill="none" stroke="#d4d4d8" stroke-width="4"/>
+<line x1="250" y1="530" x2="304.0" y2="530.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="288.2" y2="568.2" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="250.0" y2="584.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="211.8" y2="568.2" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="196.0" y2="530.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="211.8" y2="491.8" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="250.0" y2="476.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="250" y1="530" x2="288.2" y2="491.8" stroke="#a1a1aa" stroke-width="1.6"/>
+<circle cx="250" cy="530" r="9" fill="#e4e4e7"/>
+<circle cx="300" cy="530" r="70" fill="none" stroke="#4a4a52" stroke-width="16"/>
+<circle cx="300" cy="530" r="59.0" fill="none" stroke="#d4d4d8" stroke-width="4"/>
+<line x1="300" y1="530" x2="354.0" y2="530.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="338.2" y2="568.2" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="300.0" y2="584.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="261.8" y2="568.2" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="246.0" y2="530.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="261.8" y2="491.8" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="300.0" y2="476.0" stroke="#a1a1aa" stroke-width="1.6"/>
+<line x1="300" y1="530" x2="338.2" y2="491.8" stroke="#a1a1aa" stroke-width="1.6"/>
+<circle cx="300" cy="530" r="9" fill="#e4e4e7"/>
+<path d="M250,530 L470,340 L560,470" stroke="#ec4899" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="170" y="450" width="170" height="26" rx="13" fill="#ec4899"/>
+<path d="M300,400 Q360,360 410,395 L400,420 Q350,400 305,420 Z" fill="#18181b"/>
+<path d="M470,340 L465,280 L520,270" stroke="#71717a" stroke-width="12" stroke-linecap="round" fill="none"/><line x1="508" y1="270" x2="550" y2="274" stroke="#fde047" stroke-width="16" stroke-linecap="round"/>
+<path d="M190,450 L150,270 L120,255" stroke="#a1a1aa" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="118" cy="253" r="12" fill="#27272a"/>
+<circle cx="560" cy="470" r="22" fill="#a1a1aa"/><rect x="590" y="482" width="34" height="12" rx="4" fill="#27272a"/>
+</svg>

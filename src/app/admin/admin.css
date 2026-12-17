@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Admin keeps a light shell so forms stay readable */
+.admin-shell {
+  --background: #f4f4f5;
+  --foreground: #111827;
+  color: #111827;
+  background: #f4f4f5;
+}
