@@ -9,7 +9,7 @@ import { useStaffSession } from "@/admin/session";
 const DEMO_ACCOUNTS = [
   { label: "Super Admin", email: "superadmin@hmcycle.com", password: "super123", note: "Everything, incl. staff & settings" },
   { label: "Admin", email: "admin@hmcycle.com", password: "admin123", note: "All store modules" },
-  { label: "Store Manager", email: "store@hmcycle.com", password: "store123", note: "POS & stock, Main Showroom only" },
+  { label: "Store Manager", email: "store@hmcycle.com", password: "store123", note: "POS & stock, Adajan Showroom only" },
   { label: "Warehouse", email: "warehouse@hmcycle.com", password: "warehouse123", note: "Stock, orders & deliveries" },
 ];
 
